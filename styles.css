@@ -1,20 +1,77 @@
 body {
+    margin: 0;
+    background-color: black;
+
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+img { /* so that images don't eat up whole screen when I just add them */
+    width: 100%;
+}
+
+
+
+#game-area {
+    width: 100%;
+    height: 100dvh;
+
+    position: relative; /* making the area as an "anchor" */
+    overflow: hidden;   /* and clipping anything that stretches outside of it */
+                        /* so it stays fixed */
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
-
-    margin: 0;
-    height: max-content;
-    background-color: black;
 }
 
 #the-diamond {
-    background-image: url("Assets/Textures/theDiamond.png");
-    background-size: 100%;
-    background-position: -4px 58%;
     background-color: transparent;
 
-    height: 300px;
-    aspect-ratio: 1.35; /*To scale it evenly*/
+    position: relative; 
+    height: 50%;
+    aspect-ratio: 1; /*To scale it evenly*/
+
+    animation: diamond-idle-animation 3s ease-in-out infinite alternate;
+}
+
+#the-diamond img {
+    width: 100%;
+    height: 100%;
+    transform: translate(-1%, 0); /* image was slightly offset */
+}
+
+#the-diamond button {
+    cursor: pointer;
+
+    background: transparent;
+    border: none;
+
+    border-radius: 50%; /* here I limit clickable area so that its mostly */
+    position: absolute; /* the diamond itself that is clickable */
+    inset: 20% 10%;
+    transform: translate(0, -6%);
+}
+
+#diamond-dust-counter {
+    color: aqua;
+}
+
+#shop-open {
+    position: absolute;
+    right: 0;
+    
+    width: 10%;
+    aspect-ratio: 1;
+
+    border-radius: 50%;
+    overflow: hidden;
+    border: none;
+
+    background-color: white;
+
+    cursor: pointer;
+}
+
+#shop-open:hover {
+    animation: shop-shake 0.5s ease;
 }

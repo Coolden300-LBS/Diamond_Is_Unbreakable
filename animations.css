@@ -1,0 +1,22 @@
+@keyframes diamond-idle-animation {
+    from { transform: rotate(-8deg); }
+    to { transform: rotate(8deg); }
+}
+
+@keyframes diamond-hit {
+    0% {scale: 0.8;}
+    50% {scale: 1.2;}
+    100% {scale: 1;}
+}
+
+.diamond-hit-anim {
+    animation: diamond-hit 0.5s ease;
+}
+
+@keyframes shop-shake {
+    0%{transform: rotate(0deg);}
+    25%{transform: rotate(-8deg);}
+    50%{transform: rotate(5deg);}
+    75%{transform: rotate(-2deg);}
+    100%{transform: rotate(0deg);}
+}

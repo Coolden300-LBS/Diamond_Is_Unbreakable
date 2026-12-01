@@ -4,13 +4,33 @@
 <head> <!-- Declaring some stuff first -->
     <meta charset="UTF-8">
     <title>Diamond Is Unbreakable</title>
+    <link rel="icon" href="Assets/Textures/theDiamond.png">
+    
+    <link rel="stylesheet" href="animations.css">
     <link rel="stylesheet" href="styles.css">
+
     <script src="script.js" defer></script> <!-- Defering script so that it loads after content itself does -->
 </head>
 
 <body>
 
-<button id="the-diamond"></button>
+<div id="game-area">
+
+    <h1 id="diamond-dust-counter">Diamond Dust: 0</h1>
+
+    <div id="the-diamond">
+        <img src="Assets/Textures/theDiamond.png">
+        <button></button>
+    </div>
+    
+    <button id="shop-open">
+        <img src="Assets/Textures/shopIcon.jpg">
+    </button>
+</div>
+
+<div id="shop-area">
+    <button id="shop-close">exit</button>
+</div>
 
 </body>
 </html>
